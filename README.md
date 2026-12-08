@@ -1,8 +1,7 @@
 # Sarcasm Detection Using NLP
 
 A text-classification project that predicts whether a news headline is
-sarcastic or genuine using a custom Transformer encoder built with
-TensorFlow/Keras.
+sarcastic or genuine using a custom Transformer encoder.
 
 ## Project Overview
 
@@ -183,6 +182,7 @@ nltk.download("omw-1.4")
 
 ├── README.md
 |── PREREQUISITES.md
+|── DataSet Folder
 └── Sarcasam Detection Using NLP.ipynb
 ```
 
