@@ -186,10 +186,7 @@ nltk.download("omw-1.4")
 └── Sarcasam Detection Using NLP.ipynb
 ```
 
-## License
 
-No license information is specified in the notebook. Add a license file
-if you intend to distribute or reuse this project publicly.
 <div align="center">
 
 ## Thank You : )
